@@ -1,7 +1,7 @@
 ### Command List
 
-- [Clear-ChocoConfig](Clear-ChocoConfig.md)
-- [Get-ChocoConfig](Get-ChocoConfig.md)
-- [Get-ChocoFeature](Get-ChocoFeature.md)
-- [Set-ChocoConfig](Set-ChocoConfig-md)
-- [Set-ChocoFeature](Set-ChocoFeature.md)
+- [Clear-ChocoConfig](https://github.com/steviecoaster/PSChocoConfig/wiki/Clear-ChocoConfig)
+- [Get-ChocoConfig](https://github.com/steviecoaster/PSChocoConfig/wiki/Get-ChocoConfig)
+- [Get-ChocoFeature](https://github.com/steviecoaster/PSChocoConfig/wiki/Get-ChocoFeature)
+- [Set-ChocoConfig](https://github.com/steviecoaster/PSChocoConfig/wiki/Set-ChocoConfig)
+- [Set-ChocoFeature](https://github.com/steviecoaster/PSChocoConfig/wiki/Set-ChocoFeature)
