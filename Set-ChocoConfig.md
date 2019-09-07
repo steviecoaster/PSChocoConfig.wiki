@@ -22,12 +22,10 @@ Dynamically generates name values from chocolatey config file.
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> Set-ChocoConfig -Name Proxy -Value 'foo.bar'
+### EXAMPLE 1
 ```
-
-Sets chocolatey proxy value to 'foo.bar'
+Set-ChocoConfig -Name proxy -Value 'https://awesome.proxy.local'
+```
 
 ## PARAMETERS
 
